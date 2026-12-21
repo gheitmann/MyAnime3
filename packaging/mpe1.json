@@ -1,0 +1,2497 @@
+{
+  "name": "My Anime 3",
+  "id": "3d1787e3-d584-4e62-8530-cc79716c63dc",
+  "version": [
+    3,
+    7,
+    2,
+    999
+  ],
+  "author": "ElementalCrisis; MediaPortal 1.39 port by gheitmann",
+  "homepage": "https://github.com/gheitmann/MyAnime3",
+  "forum_page": "https://forum.team-mediaportal.com/threads/my-anime-3.107475/",
+  "description": "Anime collection browser for MediaPortal 1.39 (requires Shoko server)",
+  "release_date": "2026-12-21T00:00:00",
+  "files": [
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Anime3.dll",
+      "dest": "%Plugins%\\Windows\\Anime3.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Anime3.dll.config",
+      "dest": "%Plugins%\\Windows\\Anime3.dll.config"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Dynamitey.dll",
+      "dest": "%Plugins%\\Windows\\Dynamitey.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\ImpromptuInterface.dll",
+      "dest": "%Plugins%\\Windows\\ImpromptuInterface.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\MA3_FFDShowAPI.dll",
+      "dest": "%Plugins%\\Windows\\MA3_FFDShowAPI.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\MediaInfo.Wrapper.dll",
+      "dest": "%Plugins%\\Windows\\MediaInfo.Wrapper.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Nancy.Rest.Annotations.dll",
+      "dest": "%Plugins%\\Windows\\Nancy.Rest.Annotations.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Nancy.Rest.Client.dll",
+      "dest": "%Plugins%\\Windows\\Nancy.Rest.Client.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Newtonsoft.Json.dll",
+      "dest": "%Plugins%\\Windows\\Newtonsoft.Json.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Shoko.Commons.dll",
+      "dest": "%Plugins%\\Windows\\Shoko.Commons.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Shoko.Models.dll",
+      "dest": "%Plugins%\\Windows\\Shoko.Models.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Net.Http.dll",
+      "dest": "%Plugins%\\Windows\\System.Net.Http.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Runtime.InteropServices.dll",
+      "dest": "%Plugins%\\Windows\\System.Runtime.InteropServices.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Runtime.dll",
+      "dest": "%Plugins%\\Windows\\System.Runtime.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Security.Cryptography.Algorithms.dll",
+      "dest": "%Plugins%\\Windows\\System.Security.Cryptography.Algorithms.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Security.Cryptography.Encoding.dll",
+      "dest": "%Plugins%\\Windows\\System.Security.Cryptography.Encoding.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Security.Cryptography.Primitives.dll",
+      "dest": "%Plugins%\\Windows\\System.Security.Cryptography.Primitives.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.Security.Cryptography.X509Certificates.dll",
+      "dest": "%Plugins%\\Windows\\System.Security.Cryptography.X509Certificates.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\de\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\de\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\en-gb\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\en-gb\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\es\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\es\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\fr\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\fr\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\it\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\it\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\nl\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\nl\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\pl\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\pl\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\pt\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\pt\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\ru\\Shoko.Commons.resources.dll",
+      "dest": "%Plugins%\\Windows\\ru\\Shoko.Commons.resources.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Actors.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Actors.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Admin.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Admin.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_AnimeInfo.xml",
+      "dest": "%Skin%\\Ares\\Anime3_AnimeInfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Calendar.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Calendar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Char.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Char.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Dummy.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Dummy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_EpisodeList.xml",
+      "dest": "%Skin%\\Ares\\Anime3_EpisodeList.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Facade.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Facade.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Fanart.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Fanart.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Groups_Banners.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Groups_Banners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Groups_FilmstripCoverflow.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Groups_FilmstripCoverflow.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Groups_ListPosters.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Groups_ListPosters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_HiddenMenu.xml",
+      "dest": "%Skin%\\Ares\\Anime3_HiddenMenu.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Main.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Main.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_mediainfo.xml",
+      "dest": "%Skin%\\Ares\\Anime3_mediainfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Posters.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Posters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Random.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Random.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Rating.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Rating.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Recommendations.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Recommendations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Relations.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Relations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_SkinSettings.xml",
+      "dest": "%Skin%\\Ares\\Anime3_SkinSettings.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_Watching.xml",
+      "dest": "%Skin%\\Ares\\Anime3_Watching.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Ares\\Anime3_WideBanners.xml",
+      "dest": "%Skin%\\Ares\\Anime3_WideBanners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Actors.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Actors.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Admin.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Admin.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_AnimeInfo.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_AnimeInfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Background.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Background.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Calendar.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Calendar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Char.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Char.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Downloads.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Downloads.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Dummy.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Dummy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Facade.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Facade.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_FanArt.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_FanArt.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Hiddenmenu.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Hiddenmenu.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Main.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Main.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Posters.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Posters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_QueueStatus.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_QueueStatus.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Random.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Random.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Rating.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Rating.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Recommendations.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Recommendations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Relations.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Relations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_SkinSettings.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_SkinSettings.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Views.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Views.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_Watching.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_Watching.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avallanche\\Anime3_WideBanners.xml",
+      "dest": "%Skin%\\Avallanche\\Anime3_WideBanners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Actors.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Actors.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Admin.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Admin.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_AnimeInfo.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_AnimeInfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Background.standard.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Background.standard.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Background.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Background.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Calendar.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Calendar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Char.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Char.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Dummy.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Dummy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Facade.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Facade.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_FanArt.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_FanArt.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Hiddenmenu.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Hiddenmenu.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Main.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Main.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Posters.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Posters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_QueueStatus.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_QueueStatus.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Random.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Random.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Rating.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Rating.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Recommendations.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Recommendations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Relations.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Relations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_SkinSettings.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_SkinSettings.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Views.standard.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Views.standard.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Views.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Views.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_Watching.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_Watching.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Avalon\\Anime3_WideBanners.xml",
+      "dest": "%Skin%\\Avalon\\Anime3_WideBanners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Actors.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Actors.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Admin.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Admin.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_AnimeInfo.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_AnimeInfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Calendar.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Calendar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Char.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Char.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Dummy.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Dummy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_FanArt.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_FanArt.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Main.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Main.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Posters.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Posters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_QueueStatus.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_QueueStatus.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Random.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Random.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Rating.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Rating.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Recommendations.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Recommendations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Relations.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Relations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_SkinSettings.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_SkinSettings.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_Watching.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_Watching.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\DefaultWideHD\\Anime3_WideBanners.xml",
+      "dest": "%Skin%\\DefaultWideHD\\Anime3_WideBanners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Actors.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Actors.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Admin.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Admin.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_AnimeInfo.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_AnimeInfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Calendar.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Calendar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Char.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Char.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Collection.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Collection.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Dummy.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Dummy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_FanArt.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_FanArt.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Main.fanart.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Main.fanart.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Main.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Main.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Posters.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Posters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_QueueStatus.fanart.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_QueueStatus.fanart.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_QueueStatus.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_QueueStatus.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Random.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Random.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Rating.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Rating.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Recommendations.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Recommendations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Relations.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Relations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_SkinSettings.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_SkinSettings.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_Watching.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_Watching.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\StreamedMP\\Anime3_WideBanners.xml",
+      "dest": "%Skin%\\StreamedMP\\Anime3_WideBanners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Actors.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Actors.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Admin.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Admin.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_AnimeInfo.xml",
+      "dest": "%Skin%\\Titan\\Anime3_AnimeInfo.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Calendar.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Calendar.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Char.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Char.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Dummy.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Dummy.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_EpisodeList.xml",
+      "dest": "%Skin%\\Titan\\Anime3_EpisodeList.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Facade.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Facade.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Fanart.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Fanart.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Groups_Banners.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Groups_Banners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Groups_FilmstripCoverflow.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Groups_FilmstripCoverflow.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Groups_ListPosters.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Groups_ListPosters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_HiddenMenu.xml",
+      "dest": "%Skin%\\Titan\\Anime3_HiddenMenu.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Main.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Main.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Posters.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Posters.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Random.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Random.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Rating.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Rating.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Recommendations.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Recommendations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Relations.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Relations.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_SkinSettings.xml",
+      "dest": "%Skin%\\Titan\\Anime3_SkinSettings.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Time.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Time.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_Watching.xml",
+      "dest": "%Skin%\\Titan\\Anime3_Watching.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\Titan\\Anime3_WideBanners.xml",
+      "dest": "%Skin%\\Titan\\Anime3_WideBanners.xml"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime2_search_64.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime2_search_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime2_search_64.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime2_search_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime2_search_64.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime2_search_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime2_search_64.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime2_search_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime2_search_64.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime2_search_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime2_search_64.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime2_search_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_anidb.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_anidb.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_anidb.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_anidb.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_anidb.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_anidb.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_anidb.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_anidb.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_anidb.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_anidb.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_anidb.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_anidb.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowLeft_64.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_ArrowLeft_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowLeft_64.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_ArrowLeft_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowLeft_64.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_ArrowLeft_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowLeft_64.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_ArrowLeft_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowLeft_64.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_ArrowLeft_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowLeft_64.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_ArrowLeft_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowRight_64.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_ArrowRight_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowRight_64.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_ArrowRight_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowRight_64.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_ArrowRight_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowRight_64.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_ArrowRight_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowRight_64.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_ArrowRight_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ArrowRight_64.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_ArrowRight_64.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_background.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_background.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_background.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_background.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_background.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_background.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_banner_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_banner_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_banner_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_banner_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_banner_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_focus.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_banner_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_nofocus.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_banner_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_nofocus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_banner_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_nofocus.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_banner_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_nofocus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_banner_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_nofocus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_banner_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_banner_nofocus.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_banner_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_blankchar.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_blankchar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_blankchar.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_blankchar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_blankchar.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_blankchar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_blankchar.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_blankchar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_blankchar.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_blankchar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_blankchar.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_blankchar.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_cross_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_cross_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_cross_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_cross_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_cross_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_cross_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_cross_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_cross_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_cross_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_cross_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_cross_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_cross_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_DefaultBackground.jpg",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_DefaultBackground.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_DefaultBackground.jpg",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_DefaultBackground.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_DefaultBackground.jpg",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_DefaultBackground.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_DefaultBackground.jpg",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_DefaultBackground.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_DefaultBackground.jpg",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_DefaultBackground.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_DefaultBackground.jpg",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_DefaultBackground.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_dice.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_dice.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_dice.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_dice.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_dice.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_dice.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_dice.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_dice.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_dice.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_dice.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_dice.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_dice.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episodelist.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_episodelist.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episodelist.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_episodelist.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episodelist.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_episodelist.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episodelist.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_episodelist.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episodelist.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_episodelist.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episodelist.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_episodelist.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episode_background.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_episode_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episode_background.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_episode_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episode_background.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_episode_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episode_background.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_episode_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episode_background.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_episode_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_episode_background.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_episode_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ex_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_ex_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ex_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_ex_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ex_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_ex_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ex_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_ex_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ex_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_ex_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ex_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_ex_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_fanart_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_fanart_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_fanart_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_fanart_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_fanart_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_focus.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_fanart_focus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_nofocus.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_fanart_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_nofocus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_fanart_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_nofocus.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_fanart_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_nofocus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_fanart_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_nofocus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_fanart_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_nofocus.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_fanart_nofocus.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_overlay_window.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_fanart_overlay_window.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_overlay_window.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_fanart_overlay_window.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_overlay_window.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_fanart_overlay_window.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_overlay_window.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_fanart_overlay_window.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_overlay_window.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_fanart_overlay_window.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_fanart_overlay_window.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_fanart_overlay_window.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_hash.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_hash.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_hash.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_hash.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_hash.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_hash.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_hash.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_hash.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_hash.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_hash.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_hash.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_hash.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart1_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_heart1_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart1_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_heart1_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart1_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_heart1_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart1_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_heart1_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart1_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_heart1_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart1_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_heart1_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart2_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_heart2_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart2_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_heart2_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart2_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_heart2_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart2_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_heart2_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart2_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_heart2_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_heart2_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_heart2_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Download.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_Icon_Download.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Download.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_Icon_Download.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Download.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_Icon_Download.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Download.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_Icon_Download.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Download.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_Icon_Download.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Download.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_Icon_Download.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Media.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_Icon_Media.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Media.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_Icon_Media.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Media.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_Icon_Media.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Media.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_Icon_Media.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Media.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_Icon_Media.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Media.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_Icon_Media.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_Icon_Note.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_Icon_Note.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_Icon_Note.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_Icon_Note.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_Icon_Note.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_Icon_Note.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note2.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_Icon_Note2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note2.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_Icon_Note2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note2.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_Icon_Note2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note2.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_Icon_Note2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note2.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_Icon_Note2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_Icon_Note2.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_Icon_Note2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_image.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_image.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_image.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_image.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_image.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_image.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_image.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_image.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_image.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_image.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_image.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_image.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_InfoPosterFrame.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_InfoPosterFrame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_InfoPosterFrame.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_InfoPosterFrame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_InfoPosterFrame.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_InfoPosterFrame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_InfoPosterFrame.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_InfoPosterFrame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_InfoPosterFrame.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_InfoPosterFrame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_InfoPosterFrame.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_InfoPosterFrame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Info_credit_frame.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Info_credit_frame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Info_credit_frame.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Info_credit_frame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Info_credit_frame.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Info_credit_frame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Info_credit_frame.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Info_credit_frame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Info_credit_frame.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Info_credit_frame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Info_credit_frame.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Info_credit_frame.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_info_guidelines.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_info_info_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_info_guidelines.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_info_info_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_info_guidelines.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_info_info_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_info_guidelines.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_info_info_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_info_guidelines.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_info_info_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_info_guidelines.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_info_info_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_stats_guidelines.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_info_stats_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_stats_guidelines.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_info_stats_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_stats_guidelines.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_info_stats_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_stats_guidelines.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_info_stats_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_stats_guidelines.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_info_stats_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_info_stats_guidelines.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_info_stats_guidelines.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ListIcon.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_ListIcon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ListIcon.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_ListIcon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ListIcon.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_ListIcon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ListIcon.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_ListIcon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ListIcon.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_ListIcon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_ListIcon.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_ListIcon.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_1080p.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_1080p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_1080p.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_1080p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_1080p.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_1080p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_1080p.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_1080p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_1080p.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_1080p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_1080p.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_1080p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_16x9.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_16x9.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_16x9.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_16x9.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_16x9.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_16x9.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_16x9.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_16x9.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_16x9.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_16x9.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_16x9.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_16x9.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_4x3.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_4x3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_4x3.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_4x3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_4x3.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_4x3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_4x3.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_4x3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_4x3.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_4x3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_4x3.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_4x3.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_720p.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_720p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_720p.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_720p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_720p.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_720p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_720p.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_720p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_720p.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_720p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_720p.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_720p.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_AVC.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_AVC.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_AVC.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_AVC.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_AVC.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_AVC.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_AVC.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_AVC.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_AVC.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_AVC.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_AVC.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_AVC.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_bluray.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_bluray.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_bluray.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_bluray.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_bluray.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_bluray.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_bluray.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_bluray.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_bluray.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_bluray.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_bluray.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_bluray.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_Divx.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_Divx.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_Divx.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_Divx.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_Divx.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_Divx.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_Divx.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_Divx.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_Divx.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_Divx.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_Divx.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_Divx.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_dvd.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_dvd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_dvd.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_dvd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_dvd.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_dvd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_dvd.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_dvd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_dvd.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_dvd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_dvd.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_dvd.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_mpeg2.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_mpeg2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_mpeg2.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_mpeg2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_mpeg2.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_mpeg2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_mpeg2.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_mpeg2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_mpeg2.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_mpeg2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_mpeg2.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_mpeg2.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_x264.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_x264.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_x264.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_x264.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_x264.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_x264.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_x264.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_x264.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_x264.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_x264.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_x264.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_x264.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_xvid.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_logo_xvid.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_xvid.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_logo_xvid.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_xvid.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_logo_xvid.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_xvid.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_logo_xvid.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_xvid.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_logo_xvid.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_logo_xvid.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_logo_xvid.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotAvailable.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_NotAvailable.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotAvailable.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_NotAvailable.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotAvailable.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_NotAvailable.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotAvailable.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_NotAvailable.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotAvailable.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_NotAvailable.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotAvailable.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_NotAvailable.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotifyBg.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_NotifyBg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotifyBg.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_NotifyBg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotifyBg.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_NotifyBg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotifyBg.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_NotifyBg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotifyBg.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_NotifyBg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_NotifyBg.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_NotifyBg.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_128.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_question_green_128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_128.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_question_green_128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_128.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_question_green_128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_128.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_question_green_128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_128.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_question_green_128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_128.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_question_green_128.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_question_green_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_question_green_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_question_green_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_question_green_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_question_green_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_green_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_question_green_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_poster.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_question_poster.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_poster.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_question_poster.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_poster.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_question_poster.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_poster.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_question_poster.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_poster.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_question_poster.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_poster.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_question_poster.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_purple_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_question_purple_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_purple_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_question_purple_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_purple_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_question_purple_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_purple_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_question_purple_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_purple_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_question_purple_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_question_purple_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_question_purple_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_refresh_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_refresh_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_refresh_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_refresh_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_refresh_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_refresh_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_refresh_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_refresh_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_refresh_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_refresh_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_refresh_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_refresh_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_relations_background.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_relations_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_relations_background.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_relations_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_relations_background.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_relations_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_relations_background.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_relations_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_relations_background.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_relations_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_relations_background.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_relations_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_season_background.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_season_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_season_background.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_season_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_season_background.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_season_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_season_background.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_season_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_season_background.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_season_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_season_background.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_season_background.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_smile_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_smile_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_smile_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_smile_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_smile_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_smile_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_smile_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_smile_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_smile_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_smile_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_smile_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_smile_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_star_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_star_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_star_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_star_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_star_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_star_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_star_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_star_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_star_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_star_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_star_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_star_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_status_overlay.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_status_overlay.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_status_overlay.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_status_overlay.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_status_overlay.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_status_overlay.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_status_overlay.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_status_overlay.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_status_overlay.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_status_overlay.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_status_overlay.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_status_overlay.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_thumbborder.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\Anime3_thumbborder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_thumbborder.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\Anime3_thumbborder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_thumbborder.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\Anime3_thumbborder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_thumbborder.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\Anime3_thumbborder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_thumbborder.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\Anime3_thumbborder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\Anime3_thumbborder.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\Anime3_thumbborder.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_tick_48.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_tick_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_tick_48.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_tick_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_tick_48.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_tick_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_tick_48.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_tick_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_tick_48.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_tick_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_tick_48.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_tick_48.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedDVD.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedDVD.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedDVD.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedDVD.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedDVD.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedDVD.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedNA.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedNA.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedNA.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedNA.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedNA.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatchedNA.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD_right.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD_right.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD_right.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD_right.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD_right.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_DVD_right.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left_DVD.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left_DVD.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left_DVD.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left_DVD.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left_DVD.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_left_DVD.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_right.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_UnWatched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_right.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_UnWatched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_right.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_UnWatched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_right.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_UnWatched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_right.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_UnWatched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_UnWatched_right.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_UnWatched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Watched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Watched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Watched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Watched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Watched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Watched.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedDVD.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_WatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedDVD.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_WatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedDVD.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_WatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedDVD.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_WatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedDVD.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_WatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedDVD.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_WatchedDVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedNA.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_WatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedNA.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_WatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedNA.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_WatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedNA.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_WatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedNA.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_WatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_WatchedNA.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_WatchedNA.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Watched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Watched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Watched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Watched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Watched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Watched_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD_right.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Watched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD_right.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Watched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD_right.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Watched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD_right.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Watched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD_right.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Watched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_DVD_right.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Watched_DVD_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Watched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Watched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Watched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Watched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Watched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Watched_left.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left_DVD.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Watched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left_DVD.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Watched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left_DVD.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Watched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left_DVD.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Watched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left_DVD.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Watched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_left_DVD.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Watched_left_DVD.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_right.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\anime3_Watched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_right.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\anime3_Watched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_right.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\anime3_Watched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_right.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\anime3_Watched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_right.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\anime3_Watched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\anime3_Watched_right.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\anime3_Watched_right.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\BG_Anime.jpg",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\BG_Anime.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\BG_Anime.jpg",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\BG_Anime.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\BG_Anime.jpg",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\BG_Anime.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\BG_Anime.jpg",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\BG_Anime.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\BG_Anime.jpg",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\BG_Anime.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\BG_Anime.jpg",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\BG_Anime.jpg"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_back.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\nav24_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_back.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\nav24_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_back.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\nav24_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_back.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\nav24_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_back.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\nav24_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_back.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\nav24_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_next.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\nav24_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_next.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\nav24_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_next.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\nav24_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_next.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\nav24_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_next.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\nav24_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav24_next.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\nav24_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_back.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\nav32_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_back.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\nav32_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_back.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\nav32_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_back.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\nav32_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_back.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\nav32_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_back.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\nav32_back.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_next.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\nav32_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_next.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\nav32_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_next.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\nav32_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_next.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\nav32_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_next.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\nav32_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\nav32_next.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\nav32_next.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\user.png",
+      "dest": "%Skin%\\Ares\\Media\\MyAnime3\\user.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\user.png",
+      "dest": "%Skin%\\Avallanche\\Media\\MyAnime3\\user.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\user.png",
+      "dest": "%Skin%\\Avalon\\Media\\MyAnime3\\user.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\user.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\MyAnime3\\user.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\user.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\MyAnime3\\user.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\Skins\\[ Media ]\\MyAnime3\\user.png",
+      "dest": "%Skin%\\Titan\\Media\\MyAnime3\\user.png"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\F23.StringSimilarity.dll",
+      "dest": "%Plugins%\\Windows\\F23.StringSimilarity.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\Shoko.Plugin.Abstractions.dll",
+      "dest": "%Plugins%\\Windows\\Shoko.Plugin.Abstractions.dll"
+    },
+    {
+      "local": "C:\\OpenCode\\MyAnime3\\Shoko.MyAnime3\\bin\\Release\\System.ObjectModel.dll",
+      "dest": "%Plugins%\\Windows\\System.ObjectModel.dll"
+    }
+  ]
+}

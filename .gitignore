@@ -1,0 +1,12 @@
+bin/
+obj/
+packages/
+Release/
+Shoko.MyAnime3/bin/
+Shoko.MyAnime3/obj/
+Shoko.Commons/bin/
+Shoko.Commons/obj/
+FFDShowAPI/bin/
+FFDShowAPI/obj/
+dist/
+*.pdb

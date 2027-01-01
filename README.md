@@ -1,5 +1,13 @@
 # My Anime 3 3.7.2.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/ShokoAnime/MyAnime3
+- Original author(s): ShokoAnime team
+- Licence: The original upstream licenses apply (see the upstream repository; no standalone licence file was detected).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Port of My Anime 3 (ShokoAnime/MyAnime3, commit 514f2da, version 3.7.2) to MediaPortal 1.39 / .NET Framework 4.7.2. Source was built from the GitHub repository with the pinned Shoko.Commons and Shoko.Models submodules.
 
 | Item | Value |
